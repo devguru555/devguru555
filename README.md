@@ -1,4 +1,4 @@
-# Hi, I'm a Full-Stack Developer | AI Agent Builder | Python IoT Engineer 👋
+# Hi, I'm a Full-Stack Developer | AI Agent Builder | IoT Engineer 👋
 
 I build scalable web apps, intelligent AI agents, and IoT systems using Python.  
 Focused on turning ideas into real, production-ready systems.
